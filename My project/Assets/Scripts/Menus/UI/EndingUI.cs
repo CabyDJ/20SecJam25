@@ -6,10 +6,12 @@ public class EndingUI : MonoBehaviour
 {
     Animator animator;
     Button btn;
+    SpriteRenderer spr;
 
     private void Awake()
     {
         btn = GetComponent<Button>();
+        spr = GetComponent<SpriteRenderer>();
         animator = GetComponent<Animator>();
         if(animator == null)
             animator = transform.GetComponentInChildren<Animator>();
@@ -30,12 +32,18 @@ public class EndingUI : MonoBehaviour
     public void DisableUI()
     {
         ToggleInteractableBtn(false);
-        StartCoroutine(PlayAnim("HideUI"));
+        if(spr == null)
+            StartCoroutine(PlayAnim("HideUI"));
+        else
+            StartCoroutine(PlayAnim("HideSprite"));
     }
     public void EnableUI()
     {
         ToggleInteractableBtn(true);
-        StartCoroutine(PlayAnim("ShowUI"));
+        if (spr == null)
+            StartCoroutine(PlayAnim("ShowUI"));
+        else
+            StartCoroutine(PlayAnim("ShowSprite"));
     }
 
     private IEnumerator PlayAnim(string animName)

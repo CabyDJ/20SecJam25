@@ -9,6 +9,8 @@ public class ScoreMenu : MonoBehaviour
     public GameObject finalScoreGO;
     private TMP_Text finalScoreUI;
     [SerializeField]
+    private TMP_Text finalDestructionUI;
+    [SerializeField]
     private FadeInOut fade;
 
     [SerializeField]
@@ -29,6 +31,9 @@ public class ScoreMenu : MonoBehaviour
     private EndingsController endingsController;
     private int ending = 0;
 
+    [SerializeField]
+    private ScoreInputHandler inputHandler;
+
     private void Awake()
     {
         finalScoreUI = finalScoreGO.GetComponent<TMP_Text>();
@@ -38,8 +43,8 @@ public class ScoreMenu : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        //GameManager.finalScore = -100;//TEST ENDING 0
-        GameManager.finalScore = 0;//TEST ENDING 1
+        GameManager.finalScore = -100;//TEST ENDING 0
+        //GameManager.finalScore = 0;//TEST ENDING 1
         //GameManager.finalScore = 3250;//TEST ENDING 2
         //GameManager.finalScore = 6500;//TEST ENDING 3
         //GameManager.finalScore = 9750;//TEST ENDING 4
@@ -62,6 +67,7 @@ public class ScoreMenu : MonoBehaviour
 
     public IEnumerator SetScoreValue()
     {
+        finalDestructionUI.text = GameManager.destroyedThings.ToString();
         yield return new WaitForSeconds(0.5f);
         finalScoreController.StartIncreasingDisplay(GameManager.finalScore, finalScoreUI);
         //finalScoreUI.text = GameManager.finalScore.ToString();
@@ -70,6 +76,8 @@ public class ScoreMenu : MonoBehaviour
 
     public void LoadGameScene()
     {
+        if (InputDeviceTracker.instance is not null)
+            InputDeviceTracker.instance.SetControlScheme(inputHandler.PlayerInpt.currentControlScheme);
         retryBtn.enabled = false;
         menuBtn.enabled = false;
         fade.StartFadeIn(0.5f);

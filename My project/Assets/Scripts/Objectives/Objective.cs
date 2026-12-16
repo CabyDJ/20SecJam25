@@ -137,6 +137,7 @@ public class Objective : MonoBehaviour
 
     private void StartDestroy()
     {
+        GameManager.instance.IncreaseDestruction();
         particlesSys.Play();
         if (canDestroy)
         {

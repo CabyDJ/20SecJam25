@@ -8,69 +8,70 @@ using Random = UnityEngine.Random;
 public class TVAnimationsController : MonoBehaviour
 {
     Animator animator;
-    Coroutine cor;
     Objective objective;
 
     public GameObject brokenScreenGO;
 
+    private bool isPaused = true;
+
+    [Serializable]
     public class TVAnimation
     {
-        public string name;
+        //public string name;
+        public Motion animation;
         public float time;
-
-        public TVAnimation(string n, float t)
-        {
-            name = n;
-            time = t;
-        }
     }
-
+    [SerializeField]
     private List<TVAnimation> anims;
+
+    TVAnimation currentAnim;
 
     private void Awake()
     {
         objective = GetComponentInParent<Objective>();
         animator = GetComponent<Animator>();
-
-        anims = new List<TVAnimation>();
-        anims.Add(new TVAnimation("TVOff", 20f));
-        anims.Add(new TVAnimation("TVTransition", 2f));
-        anims.Add(new TVAnimation("TVCar", 4f));
-        anims.Add(new TVAnimation("TVCrabby", 5f));
-        anims.Add(new TVAnimation("TVGrass", 5f));
-        anims.Add(new TVAnimation("TVHomerGrind", 5f));
-        anims.Add(new TVAnimation("TVSignal", 3f));
-        anims.Add(new TVAnimation("TVTenna", 1.5f));
-        anims.Add(new TVAnimation("TVUIIA", 10f));
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         objective.PropertyChanged += BoolChangedEvent;
-        StartRandomAnim();
+        StartCoroutine(StartPauseFrame());
+    }
+
+    private IEnumerator StartPauseFrame()
+    {
+        int index = Mathf.FloorToInt(Random.Range(2, anims.Count));
+        currentAnim = anims[index];
+
+        animator.Play(currentAnim.animation.name.ToString());
+        yield return new WaitForEndOfFrame(); 
+        animator.enabled = false;
     }
 
     // Update is called once per frame
     void Update()
     {
-
+        if (isPaused && !GameManager.instance.GetPauseStatus())
+        {
+            Unpause();
+        }
     }
 
     private IEnumerator ChangeAnimation(float time)
     {
         yield return new WaitForSeconds(time);
-        cor = StartCoroutine(TransitionAnimation());
+        StartCoroutine(TransitionAnimation());
     }
 
     private void StartRandomAnim()
     {
         int index = Mathf.FloorToInt(Random.Range(2, anims.Count));
-        TVAnimation anim = anims[index];
+        currentAnim = anims[index];
 
-        animator.Play(anim.name);
+        animator.Play(currentAnim.animation.name.ToString());
 
-        cor = StartCoroutine(ChangeAnimation(anim.time));
+        StartCoroutine(ChangeAnimation(currentAnim.time));
     }
 
     private IEnumerator TransitionAnimation()
@@ -94,5 +95,13 @@ public class TVAnimationsController : MonoBehaviour
     private void BoolChangedEvent(object sender, PropertyChangedEventArgs args)
     {
         StartBrokenScreen();
+    }
+
+    private void Unpause()
+    {
+        animator.enabled = true;
+        isPaused = false;
+
+        StartCoroutine(ChangeAnimation(currentAnim.time));
     }
 }

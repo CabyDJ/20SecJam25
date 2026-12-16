@@ -39,12 +39,36 @@ public class RobberController : MonoBehaviour
     private bool isHit;
     private bool isGrabbingPiggy;
 
+    private bool isPaused = true;
+
     private void Start()
+    {
+
+    }
+
+    private void StartRobber()
     {
         StartCoroutine(SpawnCount());
     }
 
     private void Update()
+    {
+        CheckPause();
+
+        if(!isPaused)
+            RobbingCheck();
+    }
+
+    private void CheckPause()
+    {
+        if (isPaused && !GameManager.instance.GetPauseStatus())
+        {
+            isPaused = false;
+            StartRobber();
+        }
+    }
+
+    private void RobbingCheck()
     {
         if (isRobbing)
         {

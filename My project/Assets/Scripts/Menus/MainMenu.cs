@@ -19,6 +19,8 @@ public class MainMenu : MonoBehaviour
     [HideInInspector]
     public bool isInSettings = false;
 
+    [SerializeField]
+    private MenuInputHandler inputHandler;
 
     private void Awake()
     {
@@ -34,6 +36,8 @@ public class MainMenu : MonoBehaviour
 
     public void PlayGame()
     {
+        if (InputDeviceTracker.instance is not null)
+            InputDeviceTracker.instance.SetControlScheme(inputHandler.PlayerInpt.currentControlScheme);
         StartCoroutine(StartFadeIn());
     }
 

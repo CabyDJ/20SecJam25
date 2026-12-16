@@ -49,6 +49,8 @@ public class PlayerScript : MonoBehaviour
     private float startVolume;
     private float targetVolume;
 
+    private bool isPaused = true;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -72,39 +74,62 @@ public class PlayerScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (GameManager.instance.isGameOver)
+        //if (GameManager.instance.isGameOver)
+        //{
+        //    //SilenceFlySound(); //remove this and just reduce Mixer FX audio when timer ends? (to silence all FX instead of just the Fly sound)
+        //}
+        CheckPause();
+
+        if (!isPaused)
         {
-            //SilenceFlySound(); //remove this and just reduce Mixer FX audio when timer ends? (to silence all FX instead of just the Fly sound)
+
+            if (inputHandler.MoveInput != Vector2.zero)
+            {
+                movement = inputHandler.MoveInput;
+            }
+            //movement = inputHandler.MoveInput;
+
+            //if (!isStunned)
+            //    rb.AddForce(movement * moveSpeed);
+
+            if (dashReady && inputHandler.DashInput)
+            {
+                StartDash();
+            }
+
+            if (inputHandler.TauntInput)
+            {
+                //enemy.ThrowProjectile();
+                StartTaunt();
+            }
+
+            CheckFlipSprite();
         }
-
-        if (inputHandler.MoveInput != Vector2.zero)
-        {
-            movement = inputHandler.MoveInput;
-        }
-        //movement = inputHandler.MoveInput;
-
-        //if (!isStunned)
-        //    rb.AddForce(movement * moveSpeed);
-
-        if (dashReady && inputHandler.DashInput)
-        {
-            StartDash();
-        }
-
-        if (inputHandler.TauntInput)
-        {
-            //enemy.ThrowProjectile();
-            StartTaunt();
-        }
-
-        CheckFlipSprite();
-
     }
 
     private void FixedUpdate()
     {
-        if (!isStunned)
-            rb.AddForce(movement * moveSpeed);
+        if (!isPaused)
+        {
+            if (!isStunned)
+                rb.AddForce(movement * moveSpeed);
+        }
+    }
+
+    private void CheckPause()
+    {
+        if (isPaused && !GameManager.instance.GetPauseStatus())
+        {
+            UnpausePlayer();
+        }
+    }
+
+    private void UnpausePlayer()
+    {
+        isPaused = false;
+        animator.enabled = true;
+
+
     }
 
     private void StartTaunt()

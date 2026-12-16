@@ -5506,7 +5506,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 4
-  m_Sprite: {fileID: -3175404515530749236, guid: 05d2d819438fe73449502b456b3992c3, type: 3}
+  m_Sprite: {fileID: -698724909379759768, guid: 05d2d819438fe73449502b456b3992c3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5888,7 +5888,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 2
-  m_Sprite: {fileID: -380339714867008001, guid: 268319523860d974a95480dba484dbf0, type: 3}
+  m_Sprite: {fileID: -7268129785835399930, guid: 268319523860d974a95480dba484dbf0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6029,7 +6029,7 @@ Animator:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5933811279641781130}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: 15c9268572db3194790300d3f4f44ec8, type: 2}
   m_CullingMode: 0
@@ -6127,6 +6127,9 @@ MonoBehaviour:
   rageScore: 150
   _isRage: 0
   _isTaunt: 0
+  audioClipsThrow: []
+  tauntedAudioClips: []
+  showPoints: {fileID: 0}
 --- !u!50 &4474877499885215404
 Rigidbody2D:
   serializedVersion: 5
@@ -6469,7 +6472,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 5
-  m_Sprite: {fileID: -8252599554620254863, guid: 08e91fb673b74364684c2b20411cf7dc, type: 3}
+  m_Sprite: {fileID: -1357285499, guid: 08e91fb673b74364684c2b20411cf7dc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

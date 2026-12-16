@@ -1,0 +1,1387 @@
+fileFormatVersion: 2
+guid: 85c3c0427dacd4848beedf18140aa574
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1803024377860770163
+    second: PitiSmoke_0
+  - first:
+      213: 6456375369224997101
+    second: PitiSmoke_1
+  - first:
+      213: 4386171746095222867
+    second: PitiSmoke_2
+  - first:
+      213: 3345528905549028480
+    second: PitiSmoke_3
+  - first:
+      213: 3797297928441903762
+    second: PitiSmoke_4
+  - first:
+      213: 6831141938647496126
+    second: PitiSmoke_5
+  - first:
+      213: -8275096680326399633
+    second: PitiSmoke_6
+  - first:
+      213: -3135382140316397464
+    second: PitiSmoke_7
+  - first:
+      213: 5527285818757036966
+    second: PitiSmoke_8
+  - first:
+      213: -8868952467087659633
+    second: PitiSmoke_9
+  - first:
+      213: 1453224435439276295
+    second: PitiSmoke_10
+  - first:
+      213: 3073499513518353684
+    second: PitiSmoke_11
+  - first:
+      213: 2873659486131292539
+    second: PitiSmoke_12
+  - first:
+      213: 4733703652016336748
+    second: PitiSmoke_13
+  - first:
+      213: 1883570367758739390
+    second: PitiSmoke_14
+  - first:
+      213: 4160347380751975561
+    second: PitiSmoke_15
+  - first:
+      213: -9116788704484839715
+    second: PitiSmoke_16
+  - first:
+      213: 3979811628239036760
+    second: PitiSmoke_17
+  - first:
+      213: 1455870383801547447
+    second: PitiSmoke_18
+  - first:
+      213: -3997806931487009234
+    second: PitiSmoke_19
+  - first:
+      213: -3540766724010288309
+    second: PitiSmoke_20
+  - first:
+      213: -5625208900626116861
+    second: PitiSmoke_21
+  - first:
+      213: -8141830572481428755
+    second: PitiSmoke_22
+  - first:
+      213: -7421855754565189315
+    second: PitiSmoke_23
+  - first:
+      213: 4623817004369381742
+    second: PitiSmoke_24
+  - first:
+      213: 55620480176690013
+    second: PitiSmoke_25
+  - first:
+      213: -3059822809353632541
+    second: PitiSmoke_26
+  - first:
+      213: -1185891905829066974
+    second: PitiSmoke_27
+  - first:
+      213: -7998046851344530505
+    second: PitiSmoke_28
+  - first:
+      213: -3986280753145296545
+    second: PitiSmoke_29
+  - first:
+      213: -528047626667606734
+    second: PitiSmoke_30
+  - first:
+      213: 6781091763069620652
+    second: PitiSmoke_31
+  - first:
+      213: 725384918245200073
+    second: PitiSmoke_32
+  - first:
+      213: -3852343023870352893
+    second: PitiSmoke_33
+  - first:
+      213: 5819598601227154536
+    second: PitiSmoke_34
+  - first:
+      213: 905212227645979159
+    second: PitiSmoke_35
+  - first:
+      213: 7848711328155025232
+    second: PitiSmoke_36
+  - first:
+      213: -535340852309673325
+    second: PitiSmoke_37
+  - first:
+      213: -3067824542799884696
+    second: PitiSmoke_38
+  - first:
+      213: 7713858857641865679
+    second: PitiSmoke_39
+  - first:
+      213: -7527232721813654480
+    second: PitiSmoke_40
+  - first:
+      213: 6412332296211324474
+    second: PitiSmoke_41
+  - first:
+      213: -6466458529550685082
+    second: PitiSmoke_42
+  - first:
+      213: -7065711978064736426
+    second: PitiSmoke_43
+  - first:
+      213: 8781586609053136470
+    second: PitiSmoke_44
+  - first:
+      213: -762748360977685245
+    second: PitiSmoke_45
+  - first:
+      213: 6710335265415264769
+    second: PitiSmoke_46
+  - first:
+      213: -2877448358870582839
+    second: PitiSmoke_47
+  - first:
+      213: 627503827666272917
+    second: PitiSmoke_48
+  - first:
+      213: 7099576894648127355
+    second: PitiSmoke_49
+  - first:
+      213: -2318243797916303815
+    second: PitiSmoke_50
+  - first:
+      213: -4430144948235765063
+    second: PitiSmoke_51
+  - first:
+      213: 4176722996929665014
+    second: PitiSmoke_52
+  - first:
+      213: -6921868988577978242
+    second: PitiSmoke_53
+  - first:
+      213: -2922101029666917965
+    second: PitiSmoke_54
+  - first:
+      213: 3215146497661792535
+    second: PitiSmoke_55
+  - first:
+      213: -8432048988983161398
+    second: PitiSmoke_56
+  - first:
+      213: -6504267709422833083
+    second: PitiSmoke_57
+  - first:
+      213: 4264441867878587308
+    second: PitiSmoke_58
+  - first:
+      213: 4419111301723696446
+    second: PitiSmoke_59
+  - first:
+      213: 3033180835065443239
+    second: PitiSmoke_60
+  - first:
+      213: -1778414703284130056
+    second: PitiSmoke_61
+  - first:
+      213: -7366662432309653337
+    second: PitiSmoke_62
+  - first:
+      213: -7507216033987157905
+    second: PitiSmoke_63
+  - first:
+      213: 6421616513075589218
+    second: PitiSmoke_64
+  - first:
+      213: -41746597258993031
+    second: PitiSmoke_65
+  - first:
+      213: -6726161209799447217
+    second: PitiSmoke_66
+  - first:
+      213: 7054734422746102674
+    second: PitiSmoke_67
+  - first:
+      213: -8576376719014604142
+    second: PitiSmoke_68
+  - first:
+      213: 3646270410789659896
+    second: PitiSmoke_69
+  - first:
+      213: 6031573844670474505
+    second: PitiSmoke_70
+  - first:
+      213: -513181454565039782
+    second: PitiSmoke_71
+  - first:
+      213: 2407951417698719494
+    second: PitiSmoke_72
+  - first:
+      213: -1875438106154572883
+    second: PitiSmoke_73
+  - first:
+      213: -1430330061114656845
+    second: PitiSmoke_74
+  - first:
+      213: -6121204464099086197
+    second: PitiSmoke_75
+  - first:
+      213: 8155358914127810391
+    second: PitiSmoke_76
+  - first:
+      213: -3913004654553308096
+    second: PitiSmoke_77
+  - first:
+      213: -7888976081908378361
+    second: PitiSmoke_78
+  - first:
+      213: 5899510095773469216
+    second: PitiSmoke_79
+  - first:
+      213: -3939342675162369324
+    second: PitiSmoke_80
+  - first:
+      213: 2797521141311402181
+    second: PitiSmoke_81
+  - first:
+      213: -1597691350807512335
+    second: PitiSmoke_82
+  - first:
+      213: 3044522259556920453
+    second: PitiSmoke_83
+  - first:
+      213: -8233773832382080396
+    second: PitiSmoke_84
+  - first:
+      213: -3684999334362819022
+    second: PitiSmoke_85
+  - first:
+      213: 7861682443444874315
+    second: PitiSmoke_86
+  - first:
+      213: -6977999673117956995
+    second: PitiSmoke_87
+  - first:
+      213: -728283146849200487
+    second: PitiSmoke_88
+  - first:
+      213: 8101727608412667611
+    second: PitiSmoke_89
+  - first:
+      213: -5240709152028330187
+    second: PitiSmoke_90
+  - first:
+      213: -652792587321521713
+    second: PitiSmoke_91
+  - first:
+      213: -6202915305487215753
+    second: PitiSmoke_92
+  - first:
+      213: -5392293982030348771
+    second: PitiSmoke_93
+  - first:
+      213: -4123615257655604136
+    second: PitiSmoke_94
+  - first:
+      213: 3835024369319158023
+    second: PitiSmoke_95
+  - first:
+      213: 1624297595242868006
+    second: PitiSmoke_96
+  - first:
+      213: -3200549674482924372
+    second: PitiSmoke_97
+  - first:
+      213: -4905302094075172311
+    second: PitiSmoke_98
+  - first:
+      213: -6211818902219152196
+    second: PitiSmoke_99
+  - first:
+      213: -1806610545824252694
+    second: PitiSmoke_100
+  - first:
+      213: -195288970297261686
+    second: PitiSmoke_101
+  - first:
+      213: -5642932019697638977
+    second: PitiSmoke_102
+  - first:
+      213: -6110384640685643087
+    second: PitiSmoke_103
+  - first:
+      213: 1252368304457398450
+    second: PitiSmoke_104
+  - first:
+      213: -8735513199744129189
+    second: PitiSmoke_105
+  - first:
+      213: -7228576636304726822
+    second: PitiSmoke_106
+  - first:
+      213: 1685573696500961875
+    second: PitiSmoke_107
+  - first:
+      213: 819431535171951572
+    second: PitiSmoke_108
+  - first:
+      213: 4751946646510638013
+    second: PitiSmoke_109
+  - first:
+      213: 8979213108977351906
+    second: PitiSmoke_110
+  - first:
+      213: 6407878927796495387
+    second: PitiSmoke_111
+  - first:
+      213: 6623974070217756011
+    second: PitiSmoke_112
+  - first:
+      213: -510659906363948270
+    second: PitiSmoke_113
+  - first:
+      213: 2570700535416586927
+    second: PitiSmoke_114
+  - first:
+      213: -2942356587122707398
+    second: PitiSmoke_115
+  - first:
+      213: 9137218891727731475
+    second: PitiSmoke_116
+  - first:
+      213: 5308907375513507049
+    second: PitiSmoke_117
+  - first:
+      213: -5290373245015470287
+    second: PitiSmoke_118
+  - first:
+      213: 8767497198554638412
+    second: PitiSmoke_119
+  - first:
+      213: -5456494989011373743
+    second: PitiSmoke_120
+  - first:
+      213: 6332127749664597171
+    second: PitiSmoke_121
+  - first:
+      213: -4957863588412185482
+    second: PitiSmoke_122
+  - first:
+      213: -3545379402955114995
+    second: PitiSmoke_123
+  - first:
+      213: -1473336294421268998
+    second: PitiSmoke_124
+  - first:
+      213: 6215299946698039209
+    second: PitiSmoke_125
+  - first:
+      213: -8085468607002145232
+    second: PitiSmoke_126
+  - first:
+      213: -3658556199390118760
+    second: PitiSmoke_127
+  - first:
+      213: 3677318155803674743
+    second: PitiSmoke_128
+  - first:
+      213: 8606266468744689598
+    second: PitiSmoke_129
+  - first:
+      213: 7285889085085246669
+    second: PitiSmoke_130
+  - first:
+      213: -2065652454823959214
+    second: PitiSmoke_131
+  - first:
+      213: -2465964663805223661
+    second: PitiSmoke_132
+  - first:
+      213: 4390179271646795966
+    second: PitiSmoke_133
+  - first:
+      213: 5850202188318889793
+    second: PitiSmoke_134
+  - first:
+      213: 4334698719738037980
+    second: PitiSmoke_135
+  - first:
+      213: 2722838477147517102
+    second: PitiSmoke_136
+  - first:
+      213: -7089326933532046698
+    second: PitiSmoke_137
+  - first:
+      213: 8359569310272135015
+    second: PitiSmoke_138
+  - first:
+      213: -2304561814818505065
+    second: PitiSmoke_139
+  - first:
+      213: -383770263633042633
+    second: PitiSmoke_140
+  - first:
+      213: -3495599277834276289
+    second: PitiSmoke_141
+  - first:
+      213: -4195325243207133281
+    second: PitiSmoke_142
+  - first:
+      213: -3086121586964608332
+    second: PitiSmoke_143
+  - first:
+      213: -1683395564517286188
+    second: PitiSmoke_144
+  - first:
+      213: 6044016622718848435
+    second: PitiSmoke_145
+  - first:
+      213: -4664880251195838285
+    second: PitiSmoke_146
+  - first:
+      213: 7016255278433546525
+    second: PitiSmoke_147
+  - first:
+      213: 6663894228682458386
+    second: PitiSmoke_148
+  - first:
+      213: -5626236266929330591
+    second: PitiSmoke_149
+  - first:
+      213: 3782621881499224156
+    second: PitiSmoke_150
+  - first:
+      213: 6733160113794339300
+    second: PitiSmoke_151
+  - first:
+      213: 8944831175402937512
+    second: PitiSmoke_152
+  - first:
+      213: 2074822469489303032
+    second: PitiSmoke_153
+  - first:
+      213: 5892132957967640767
+    second: PitiSmoke_154
+  - first:
+      213: 1886283410919396347
+    second: PitiSmoke_155
+  - first:
+      213: 8769915908349469629
+    second: PitiSmoke_156
+  - first:
+      213: -5559746355393635066
+    second: PitiSmoke_157
+  - first:
+      213: 5874842127250587935
+    second: PitiSmoke_158
+  - first:
+      213: -7152948897425066445
+    second: PitiSmoke_159
+  - first:
+      213: 903378783758353453
+    second: PitiSmoke_160
+  - first:
+      213: 3888641110317313794
+    second: PitiSmoke_161
+  - first:
+      213: -9187476699245263557
+    second: PitiSmoke_162
+  - first:
+      213: -2084935262035493645
+    second: PitiSmoke_163
+  - first:
+      213: -8280508849756086700
+    second: PitiSmoke_164
+  - first:
+      213: 2495219698651166028
+    second: PitiSmoke_165
+  - first:
+      213: -5729167891275942704
+    second: PitiSmoke_166
+  - first:
+      213: 5727199658936057762
+    second: PitiSmoke_167
+  - first:
+      213: 18862486780656356
+    second: PitiSmoke_168
+  - first:
+      213: -7372562754757944816
+    second: PitiSmoke_169
+  - first:
+      213: 2001084379226463670
+    second: PitiSmoke_170
+  - first:
+      213: 2880107293573758380
+    second: PitiSmoke_171
+  - first:
+      213: -3102415329217399168
+    second: PitiSmoke_172
+  - first:
+      213: -2913927860893697549
+    second: PitiSmoke_173
+  - first:
+      213: -4770904911143609695
+    second: PitiSmoke_174
+  - first:
+      213: 7950586793421635295
+    second: PitiSmoke_175
+  - first:
+      213: 8626601482975344181
+    second: PitiSmoke_176
+  - first:
+      213: 5628715102683412560
+    second: PitiSmoke_177
+  - first:
+      213: 3837717799663312419
+    second: PitiSmoke_178
+  - first:
+      213: 8124038123726192105
+    second: PitiSmoke_179
+  - first:
+      213: -6678089919190770640
+    second: PitiSmoke_180
+  - first:
+      213: -2739948594079520151
+    second: PitiSmoke_181
+  - first:
+      213: 1974544329818000669
+    second: PitiSmoke_182
+  - first:
+      213: 8886115514951173141
+    second: PitiSmoke_183
+  - first:
+      213: -6569089049533173178
+    second: PitiSmoke_184
+  - first:
+      213: 7486620575749579696
+    second: PitiSmoke_185
+  - first:
+      213: 253202712883218786
+    second: PitiSmoke_186
+  - first:
+      213: 3536118570165403574
+    second: PitiSmoke_187
+  - first:
+      213: -2653985221833090790
+    second: PitiSmoke_188
+  - first:
+      213: 8589096619071997784
+    second: PitiSmoke_189
+  - first:
+      213: 9158545405144620376
+    second: PitiSmoke_190
+  - first:
+      213: -8107821491964086689
+    second: PitiSmoke_191
+  - first:
+      213: 1242506862157475839
+    second: PitiSmoke_192
+  - first:
+      213: 3540585118958952767
+    second: PitiSmoke_193
+  - first:
+      213: -8693432675808806705
+    second: PitiSmoke_194
+  - first:
+      213: 294525225532545115
+    second: PitiSmoke_195
+  - first:
+      213: -9222265891266699248
+    second: PitiSmoke_196
+  - first:
+      213: 6663191722256028913
+    second: PitiSmoke_197
+  - first:
+      213: 6942911196103389590
+    second: PitiSmoke_198
+  - first:
+      213: 3400401233235161132
+    second: PitiSmoke_199
+  - first:
+      213: -3442248110875450194
+    second: PitiSmoke_200
+  - first:
+      213: 6064099123580260987
+    second: PitiSmoke_201
+  - first:
+      213: 7210352351798018587
+    second: PitiSmoke_202
+  - first:
+      213: -6330854565701371805
+    second: PitiSmoke_203
+  - first:
+      213: -3868743942971241946
+    second: PitiSmoke_204
+  - first:
+      213: -4900474164137319063
+    second: PitiSmoke_205
+  - first:
+      213: 2217922624559123827
+    second: PitiSmoke_206
+  - first:
+      213: 5124507003765540097
+    second: PitiSmoke_207
+  - first:
+      213: 5847486397519163632
+    second: PitiSmoke_208
+  - first:
+      213: 2578440462606671207
+    second: PitiSmoke_209
+  - first:
+      213: -5329523885315255027
+    second: PitiSmoke_210
+  - first:
+      213: 1549518058725201535
+    second: PitiSmoke_211
+  - first:
+      213: 4211969680718028728
+    second: PitiSmoke_212
+  - first:
+      213: 1968343234649729399
+    second: PitiSmoke_213
+  - first:
+      213: 3233400668838516737
+    second: PitiSmoke_214
+  - first:
+      213: 2694905407680750314
+    second: PitiSmoke_215
+  - first:
+      213: 6635720082745568080
+    second: PitiSmoke_216
+  - first:
+      213: 8178263594784868749
+    second: PitiSmoke_217
+  - first:
+      213: 4951804734238067469
+    second: PitiSmoke_218
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PitiSmoke_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379c2cb6e11a50910800000000000000
+      internalID: 1803024377860770163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8cc33e037a99950800000000000000
+      internalID: 6456375369224997101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_2
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3505cd1d6ffcedc30800000000000000
+      internalID: 4386171746095222867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_3
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c1d0170d4bd6e20800000000000000
+      internalID: 3345528905549028480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_4
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a3b13d856b2b430800000000000000
+      internalID: 3797297928441903762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_5
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 320
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb57b5776671dce50800000000000000
+      internalID: 6831141938647496126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69712f9963f82d80800000000000000
+      internalID: -8275096680326399633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_7
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860565b2e82ec74d0800000000000000
+      internalID: -3135382140316397464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_8
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab3117da2dd4bc40800000000000000
+      internalID: 5527285818757036966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_9
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d6a6d88b62be480800000000000000
+      internalID: -8868952467087659633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce0662ee7977e414a9e344377e56fe84
+      internalID: 1453224435439276295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_11
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2fb2a44f119fac4cba7d6ac75cc0295
+      internalID: 3073499513518353684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_12
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea25d3fea2c7274f98534e619b0f1da
+      internalID: 2873659486131292539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_13
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0245aa646aaf1744a88f567664dc6372
+      internalID: 4733703652016336748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_14
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 160
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a80dcf1fab93a8741821a143f9d01115
+      internalID: 1883570367758739390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeeb6bb3d1dcb6743821ec70298c1007
+      internalID: 4160347380751975561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_16
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd1e6e8f112496344a5c220ef6605a17
+      internalID: -9116788704484839715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba3806e8173eebb479578187ca8647a4
+      internalID: 3979811628239036760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_18
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e9f47de470902941905cc5601817bfa
+      internalID: 1455870383801547447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_19
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3feee574d4b9f24fb7d256b8737394d
+      internalID: -3997806931487009234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_20
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357c06938a6cbb94ca783ba744b8bab3
+      internalID: -3540766724010288309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_21
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d89f2941b08ce4a8e27ee2c38fdae2
+      internalID: -5625208900626116861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_22
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48f1962430b07634293a8e8a2a954ef1
+      internalID: -8141830572481428755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_23
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8286ba59ec199e543a01f763b46fe4aa
+      internalID: -7421855754565189315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_24
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8300c35d6f7287044973e16fe83370cb
+      internalID: 4623817004369381742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PitiSmoke_25
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d630dc745a2abd6449e3ac9732026788
+      internalID: 55620480176690013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9ca090591b81f2440bb74a218b9f7e38
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":11.0,"y":3.0},"gridSpriteSize":{"x":160.0,"y":160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PitiSmoke_0: 1803024377860770163
+      PitiSmoke_1: 6456375369224997101
+      PitiSmoke_10: 1453224435439276295
+      PitiSmoke_11: 3073499513518353684
+      PitiSmoke_12: 2873659486131292539
+      PitiSmoke_13: 4733703652016336748
+      PitiSmoke_14: 1883570367758739390
+      PitiSmoke_15: 4160347380751975561
+      PitiSmoke_16: -9116788704484839715
+      PitiSmoke_17: 3979811628239036760
+      PitiSmoke_18: 1455870383801547447
+      PitiSmoke_19: -3997806931487009234
+      PitiSmoke_2: 4386171746095222867
+      PitiSmoke_20: -3540766724010288309
+      PitiSmoke_21: -5625208900626116861
+      PitiSmoke_22: -8141830572481428755
+      PitiSmoke_23: -7421855754565189315
+      PitiSmoke_24: 4623817004369381742
+      PitiSmoke_25: 55620480176690013
+      PitiSmoke_3: 3345528905549028480
+      PitiSmoke_4: 3797297928441903762
+      PitiSmoke_5: 6831141938647496126
+      PitiSmoke_6: -8275096680326399633
+      PitiSmoke_7: -3135382140316397464
+      PitiSmoke_8: 5527285818757036966
+      PitiSmoke_9: -8868952467087659633
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

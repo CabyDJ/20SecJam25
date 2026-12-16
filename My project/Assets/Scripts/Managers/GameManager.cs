@@ -46,6 +46,11 @@ public class GameManager : MonoBehaviour
 
     [SerializeField]
     private AudioClip[] audioClips;
+
+    private bool pauseGame = true;
+    [HideInInspector]
+    public static int destroyedThings;
+
     private void Awake()
     {
         if (instance == null)
@@ -61,35 +66,55 @@ public class GameManager : MonoBehaviour
     {
         Application.targetFrameRate = 60;
         score = 0;
+        destroyedThings = 0;
         time = 20; 
         isGameOver = false; 
         gotHit = false;
 
         fade.StartFadeOut(fade.fadeTime);
 
-        StartCoroutine(PlayMusic());
+        //StartCoroutine(PlayMusic());
+        //SetTimeScale(0f);
     }
 
     // Update is called once per frame
     void Update()
     {
-        time -= Time.deltaTime;
-        //Debug.Log(time);
-
-        if ( time <= timeLimit)
+        if (!pauseGame)
         {
-            time = 0;
-            //Debug.Log("Time out!");
+            time -= Time.deltaTime;
+            //Debug.Log(time);
 
-            finalScore = score;
-
-            if (!isGameOver)
+            if (time <= timeLimit)
             {
-                StartCoroutine(StartSlowmo());
-            }
+                time = 0;
+                //Debug.Log("Time out!");
 
-            isGameOver = true;
+                finalScore = score;
+
+                if (!isGameOver)
+                {
+                    StartCoroutine(StartSlowmo());
+                }
+
+                isGameOver = true;
+            }
         }
+    }
+
+    public void StartGame()
+    {
+        //Debug.Log("GO GO GO GO GO");
+        pauseGame = false;
+
+        //SetTimeScale(1f);
+
+        StartCoroutine(PlayMusic());
+    }
+
+    public bool GetPauseStatus()
+    {
+        return pauseGame;
     }
 
     public void ChangeScore(int value)
@@ -157,5 +182,10 @@ public class GameManager : MonoBehaviour
     public static int GetScore()
     {
         return score;
+    }
+
+    public void IncreaseDestruction()
+    {
+        destroyedThings++;
     }
 }

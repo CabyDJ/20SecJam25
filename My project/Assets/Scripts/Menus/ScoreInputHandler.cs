@@ -6,7 +6,7 @@ using System.Collections;
 
 public class ScoreInputHandler : MonoBehaviour
 {
-    private PlayerInput PlayerInpt { get; set; }
+    public PlayerInput PlayerInpt { get; private set; }
     private InputActionMap MenuMap { get; set; }
     public bool SubmitInput { get; private set; }
     public bool ClickInput { get; private set; }

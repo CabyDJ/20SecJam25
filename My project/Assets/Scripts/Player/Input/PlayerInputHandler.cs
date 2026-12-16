@@ -21,6 +21,8 @@ public class PlayerInputHandler : MonoBehaviour
     private InputActionMap GameplayMap { get; set; }
     private InputActionMap MenuMap { get; set; }
 
+    private bool hasInputted;
+
     private void Awake()
     {
         PlayerInpt = GetComponent<PlayerInput>();
@@ -29,22 +31,38 @@ public class PlayerInputHandler : MonoBehaviour
         MenuMap = PlayerInpt.actions.FindActionMap("Menu");
     }
 
+    private void Start()
+    {
+        //Debug.Log(InputDeviceTracker.instance.didStart);
+        //Debug.Log(InputDeviceTracker.instance.currentDevice);
+        //Debug.Log(!InputDeviceTracker.instance);
+        if (InputDeviceTracker.instance is not null)
+            PlayerInpt.SwitchCurrentControlScheme(InputDeviceTracker.instance.currentDevice);
+    }
+
+    //private void Update()
+    //{
+    //    Debug.Log(PlayerInpt.currentControlScheme);
+    //}
+
     //// Start is called once before the first execution of Update after the MonoBehaviour is created
     //void Start()
     //{
-        
+
     //}
 
     //// Update is called once per frame
     //void Update()
     //{
-        
+
     //}
 
     public void OnMoveInput(InputAction.CallbackContext context)
     {
         RawMoveInput = context.ReadValue<Vector2>();
         MoveInput = RawMoveInput.normalized;
+
+        Unpause();
     }
 
     public void OnDashInput(InputAction.CallbackContext context)
@@ -61,6 +79,7 @@ public class PlayerInputHandler : MonoBehaviour
     public void SetDash(bool dash)
     {
         DashInput = dash;
+        Unpause();
     }
 
     private IEnumerator StartDashHoldTime()
@@ -91,11 +110,21 @@ public class PlayerInputHandler : MonoBehaviour
     public void SetTaunt(bool taunt)
     {
         TauntInput = taunt;
+        Unpause();
     }
 
     private IEnumerator StartTauntHoldTime()
     {
         yield return new WaitForSeconds(inputHoldTime);
         TauntInput = false;
+    }
+
+    private void Unpause()
+    {
+        if (!hasInputted && GameManager.instance.GetPauseStatus())
+        {
+            GameManager.instance.StartGame();
+            hasInputted = true;
+        }
     }
 }

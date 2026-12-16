@@ -1,0 +1,450 @@
+fileFormatVersion: 2
+guid: 1c6331cef9ca3be4193ba820edea15ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1311976555475758109
+    second: FatEndFXFinisher_0
+  - first:
+      213: -5215907811265001881
+    second: FatEndFXFinisher_1
+  - first:
+      213: -876641932670405330
+    second: FatEndFXFinisher_2
+  - first:
+      213: -47982226295451008
+    second: FatEndFXFinisher_3
+  - first:
+      213: 3854597045570560881
+    second: FatEndFXFinisher_4
+  - first:
+      213: 8371041338256670719
+    second: FatEndFXFinisher_5
+  - first:
+      213: -2790855720326842049
+    second: FatEndFXFinisher_6
+  - first:
+      213: -209694872707347767
+    second: FatEndFXFinisher_7
+  - first:
+      213: 6574138900680242514
+    second: FatEndFXFinisher_8
+  - first:
+      213: 3465487859614841327
+    second: FatEndFXFinisher_9
+  - first:
+      213: 3407553957049176441
+    second: FatEndFXFinisher_10
+  - first:
+      213: 1995668836471782332
+    second: FatEndFXFinisher_11
+  - first:
+      213: 6757621583106813644
+    second: FatEndFXFinisher_12
+  - first:
+      213: 3325145639287912251
+    second: FatEndFXFinisher_13
+  - first:
+      213: 3372799184529727608
+    second: FatEndFXFinisher_14
+  - first:
+      213: 8864650453480861205
+    second: FatEndFXFinisher_15
+  - first:
+      213: 6921928113694252443
+    second: FatEndFXFinisher_16
+  - first:
+      213: 7926436533038514394
+    second: FatEndFXFinisher_17
+  - first:
+      213: 2413820314557541788
+    second: FatEndFXFinisher_18
+  - first:
+      213: 335611846976960546
+    second: FatEndFXFinisher_19
+  - first:
+      213: -6084583495844398303
+    second: FatEndFXFinisher_20
+  - first:
+      213: -1867018189042620389
+    second: FatEndFXFinisher_21
+  - first:
+      213: -5606244950787474684
+    second: FatEndFXFinisher_22
+  - first:
+      213: -8922055856498249802
+    second: FatEndFXFinisher_23
+  - first:
+      213: -898260452443729287
+    second: FatEndFXFinisher_24
+  - first:
+      213: -4178175409887148867
+    second: FatEndFXFinisher_25
+  - first:
+      213: -5791275668259005125
+    second: FatEndFXFinisher_26
+  - first:
+      213: 432311228657367515
+    second: FatEndFXFinisher_27
+  - first:
+      213: 4949283692680280562
+    second: FatEndFXFinisher_28
+  - first:
+      213: -5531935037911690976
+    second: FatEndFXFinisher_29
+  - first:
+      213: -3911497735929497074
+    second: FatEndFXFinisher_30
+  - first:
+      213: 5877086005703594676
+    second: FatEndFXFinisher_31
+  - first:
+      213: -2627898723542160867
+    second: FatEndFXFinisher_32
+  - first:
+      213: -2314500372775152844
+    second: FatEndFXFinisher_33
+  - first:
+      213: -7125724003434397517
+    second: FatEndFXFinisher_34
+  - first:
+      213: 4721749089142214405
+    second: FatEndFXFinisher_35
+  - first:
+      213: -4637112858220632153
+    second: FatEndFXFinisher_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FatEndFXFinisher_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e31a31264ceacde0800000000000000
+      internalID: -1311976555475758109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXFinisher_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7664d501b7f5d97b0800000000000000
+      internalID: -5215907811265001881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXFinisher_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25f7ff8eca85d3f0800000000000000
+      internalID: -876641932670405330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXFinisher_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082902e5b68855ff0800000000000000
+      internalID: -47982226295451008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXFinisher_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173e08527974e7530800000000000000
+      internalID: 3854597045570560881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXFinisher_5
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff36e6deb9eb2470800000000000000
+      internalID: 8371041338256670719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXFinisher_6
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f393d8a4283e449d0800000000000000
+      internalID: -2790855720326842049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXFinisher_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cace01df93071df0800000000000000
+      internalID: -209694872707347767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXFinisher_8
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2557f17bf780c3b50800000000000000
+      internalID: 6574138900680242514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7caee90855f963b4ab61f6f6564c26a9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":9.0,"y":1.0},"gridSpriteSize":{"x":80.0,"y":80.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      FatEndFXFinisher_0: -1311976555475758109
+      FatEndFXFinisher_1: -5215907811265001881
+      FatEndFXFinisher_2: -876641932670405330
+      FatEndFXFinisher_3: -47982226295451008
+      FatEndFXFinisher_4: 3854597045570560881
+      FatEndFXFinisher_5: 8371041338256670719
+      FatEndFXFinisher_6: -2790855720326842049
+      FatEndFXFinisher_7: -209694872707347767
+      FatEndFXFinisher_8: 6574138900680242514
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

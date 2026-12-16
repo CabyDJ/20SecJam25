@@ -1,0 +1,305 @@
+fileFormatVersion: 2
+guid: a97ecdcfa63eea042bd36d06c0278fa8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4797198448345624931
+    second: FatEndFXBarrage_0
+  - first:
+      213: 8973071906152190663
+    second: FatEndFXBarrage_1
+  - first:
+      213: 7538738194937735359
+    second: FatEndFXBarrage_2
+  - first:
+      213: 114823421642429224
+    second: FatEndFXBarrage_3
+  - first:
+      213: -4602274739184181290
+    second: FatEndFXBarrage_4
+  - first:
+      213: -7004300088127056537
+    second: FatEndFXBarrage_5
+  - first:
+      213: -5811488008483159278
+    second: FatEndFXBarrage_6
+  - first:
+      213: -1715975728410482405
+    second: FatEndFXBarrage_7
+  - first:
+      213: 558546054614048568
+    second: FatEndFXBarrage_8
+  - first:
+      213: 7951541992067290892
+    second: FatEndFXBarrage_9
+  - first:
+      213: 7966919217125165410
+    second: FatEndFXBarrage_10
+  - first:
+      213: -5086441974156878824
+    second: FatEndFXBarrage_11
+  - first:
+      213: -8573702574469372167
+    second: FatEndFXBarrage_12
+  - first:
+      213: -3949377440438983905
+    second: FatEndFXBarrage_13
+  - first:
+      213: 7906970719699816170
+    second: FatEndFXBarrage_14
+  - first:
+      213: 502832226414988137
+    second: FatEndFXBarrage_15
+  - first:
+      213: -5491699912450804083
+    second: FatEndFXBarrage_16
+  - first:
+      213: 3922339857944058102
+    second: FatEndFXBarrage_17
+  - first:
+      213: -7028385853082092757
+    second: FatEndFXBarrage_18
+  - first:
+      213: 4868775429021813134
+    second: FatEndFXBarrage_19
+  - first:
+      213: 9175911879583955497
+    second: FatEndFXBarrage_20
+  - first:
+      213: 298906985017848991
+    second: FatEndFXBarrage_21
+  - first:
+      213: 7148694880336598008
+    second: FatEndFXBarrage_22
+  - first:
+      213: -9102597454596251638
+    second: FatEndFXBarrage_23
+  - first:
+      213: -5106207492331658177
+    second: FatEndFXBarrage_24
+  - first:
+      213: -5701587486027824538
+    second: FatEndFXBarrage_25
+  - first:
+      213: 2392515371039870714
+    second: FatEndFXBarrage_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FatEndFXBarrage_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ecd498d6dec6db0800000000000000
+      internalID: -4797198448345624931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXBarrage_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c21d367b51c68c70800000000000000
+      internalID: 8973071906152190663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXBarrage_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8eee3427afe9860800000000000000
+      internalID: 7538738194937735359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FatEndFXBarrage_3
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82354ea2b4fe79100800000000000000
+      internalID: 114823421642429224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e639ecb24969ae643a9adab0677ee714
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":80.0,"y":80.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      FatEndFXBarrage_0: -4797198448345624931
+      FatEndFXBarrage_1: 8973071906152190663
+      FatEndFXBarrage_2: 7538738194937735359
+      FatEndFXBarrage_3: 114823421642429224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

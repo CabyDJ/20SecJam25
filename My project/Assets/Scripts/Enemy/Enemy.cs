@@ -94,6 +94,8 @@ public class Enemy : MonoBehaviour
     [SerializeField]
     private ShowPoints showPoints;
 
+    private bool isPaused = true;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -102,33 +104,51 @@ public class Enemy : MonoBehaviour
 
     void Start()
     {
-        moveDir = Vector2.zero;
+        moveDir = Vector2.left;
         //InvokeRepeating(nameof(ThrowProjectile), 2f, throwTime);
         //StartCoroutine(HalfTimeBonus());
         //CalculateFinalMoveSpeed();
         //CalculateFinalThrowSpeed();
+        isPaused = true;
         isRage = false;
         isTaunt = false;
         GenerateNextProjectile();
+        AnimationChanges();
     }
 
     void Update()
     {
-        moveDir = (player.transform.position - transform.position).normalized;
+        CheckPause();
 
-        CheckPlayerIsNear();
+        if (!isPaused)
+        {
+            moveDir = (player.transform.position - transform.position).normalized;
 
-        //CalculateFinalMoveSpeed();
-        //CalculateFinalThrowSpeed();
+            CheckPlayerIsNear();
 
-        ThrowTimer();
+            //CalculateFinalMoveSpeed();
+            //CalculateFinalThrowSpeed();
 
-        AnimationChanges();
+            ThrowTimer();
+
+            AnimationChanges();
+        }
     }
 
     private void FixedUpdate()
     {
-        rb.AddForce(moveDir * (/*moveSpeed **/ totalMoveSpeedBonus/*moveSpeedBonus*/));
+        if (!isPaused)
+        {
+            rb.AddForce(moveDir * (/*moveSpeed **/ totalMoveSpeedBonus/*moveSpeedBonus*/));
+        }
+    }
+    private void CheckPause()
+    {
+        if(isPaused && !GameManager.instance.GetPauseStatus())
+        {
+            isPaused = false;
+            animator.enabled = true;
+        }
     }
 
     private void AnimationChanges()
